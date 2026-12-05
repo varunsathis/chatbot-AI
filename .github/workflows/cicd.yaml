@@ -3,8 +3,7 @@ name: Deploy chatbot-AI Docker Image to EC2
 on:
   push:
     branches: [main]
-    paths-ignore:
-      - 'README.md'
+  workflow_dispatch:
 
 jobs:
   Continuous-Integration:
