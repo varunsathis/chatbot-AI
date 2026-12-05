@@ -8,4 +8,5 @@ langchain-pinecone==0.2.3
 langchain_community
 langchain_openai
 langchain_experimental
+langchain-google-genai
 -e .
