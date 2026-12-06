@@ -1,13 +1,13 @@
 sentence-transformers==2.2.2
-langchain
+langchain==0.3.7
 flask
 pypdf
 python-dotenv
 pinecone[grpc]
 langchain-pinecone==0.2.3
-langchain_community
-langchain_openai
-langchain_experimental
-langchain-google-genai
-langchain-classic
+langchain_community==0.3.7
+langchain_openai==0.2.8
+langchain_experimental==0.3.3
+langchain-google-genai==2.0.6
+langchain-classic==0.3.0
 -e .
