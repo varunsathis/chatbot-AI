@@ -7,6 +7,6 @@ langchain-pinecone==0.2.8
 langchain-openai==0.3.24
 langchain-community==0.3.26
 langchain-google-genai==2.0.6
-langchain-classic==0.3.0
+langchain-classic==1.0.5
 pinecone[grpc]
 -e .
